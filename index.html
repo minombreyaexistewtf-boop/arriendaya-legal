@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArriendaYa — Documentos Legales</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1a56a4;
+    --accent: #2c7be5;
+    --bg: #f7f8fc;
+    --surface: #ffffff;
+    --text: #1a1f36;
+    --muted: #6b7280;
+    --border: #e5e9f2;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+  }
+
+  /* Header */
+  header {
+    background: var(--primary);
+    color: white;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  header .logo {
+    font-family: 'Sora', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  header .logo span { color: #93c5fd; }
+  header p {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.9rem;
+    opacity: 0.75;
+    font-weight: 300;
+  }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    justify-content: center;
+    background: var(--primary);
+    padding: 0 24px;
+    gap: 4px;
+  }
+  .tab {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 14px 28px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: rgba(255,255,255,0.6);
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+    letter-spacing: 0.3px;
+  }
+  .tab:hover { color: white; }
+  .tab.active {
+    color: white;
+    border-bottom-color: #93c5fd;
+  }
+
+  /* Content */
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  .doc { display: none; }
+  .doc.active { display: block; }
+
+  .doc-header {
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid var(--border);
+  }
+  .doc-header h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .doc-header .date {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  h2 {
+    font-family: 'Sora', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin: 36px 0 12px;
+  }
+  h3 {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 24px 0 8px;
+  }
+  p { margin-bottom: 14px; font-size: 0.97rem; color: #374151; }
+  ul {
+    margin: 8px 0 16px 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  ul li {
+    font-size: 0.97rem;
+    color: #374151;
+    padding: 5px 0 5px 20px;
+    position: relative;
+  }
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* Contact box */
+  .contact-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-top: 16px;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.9rem;
+    color: var(--primary);
+  }
+  .contact-box a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 600px) {
+    .tab { padding: 12px 16px; font-size: 0.8rem; }
+    .container { padding: 32px 16px 60px; }
+    .doc-header h1 { font-size: 1.3rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Arrienda<span>Ya</span></div>
+  <p>Documentos Legales · Colombia</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" onclick="showDoc('terminos', this)">Términos y Condiciones</button>
+  <button class="tab" onclick="showDoc('privacidad', this)">Política de Privacidad</button>
+</div>
+
+<div class="container">
+
+  <!-- TÉRMINOS Y CONDICIONES -->
+  <div class="doc active" id="terminos">
+    <div class="doc-header">
+      <h1>Términos y Condiciones de Uso</h1>
+      <div class="date">Última actualización: 3 de junio de 2025</div>
+    </div>
+
+    <h2>1. Aceptación de los Términos</h2>
+    <p>Al descargar, instalar o utilizar la aplicación móvil ArriendaYa (en adelante "la App"), usted acepta quedar vinculado por estos Términos y Condiciones. Si no está de acuerdo con alguno de estos términos, le solicitamos no utilizar la App.</p>
+
+    <h2>2. Descripción del Servicio</h2>
+    <p>ArriendaYa es una plataforma digital que conecta a personas que buscan arrendar inmuebles con propietarios y arrendadores en Colombia. La App actúa exclusivamente como intermediario y no es parte de los contratos de arrendamiento celebrados entre usuarios.</p>
+    <p>Los servicios incluyen:</p>
+    <ul>
+      <li>Publicación y búsqueda de propiedades en arriendo</li>
+      <li>Sistema de verificación de identidad de usuarios</li>
+      <li>Mensajería entre interesados y propietarios</li>
+      <li>Publicación de fotos y descripción de inmuebles</li>
+      <li>Membresía PRO con beneficios adicionales</li>
+    </ul>
+
+    <h2>3. Registro y Cuenta de Usuario</h2>
+    <p>Para acceder a las funcionalidades de la App, el usuario debe:</p>
+    <ul>
+      <li>Ser mayor de 18 años</li>
+      <li>Proporcionar información veraz, completa y actualizada</li>
+      <li>Mantener la confidencialidad de sus credenciales de acceso</li>
+      <li>Notificar de inmediato cualquier uso no autorizado de su cuenta</li>
+    </ul>
+    <p>El usuario es responsable de todas las actividades realizadas desde su cuenta. ArriendaYa se reserva el derecho de suspender o cancelar cuentas que incumplan estos términos.</p>
+
+    <h2>4. Publicación de Propiedades</h2>
+    <p>Los usuarios que publiquen propiedades declaran y garantizan que:</p>
+    <ul>
+      <li>Son propietarios del inmueble o tienen autorización legal para arrendarlo</li>
+      <li>La información publicada es veraz y corresponde al estado actual del inmueble</li>
+      <li>Las fotografías publicadas corresponden al inmueble real</li>
+      <li>El precio publicado es el precio real de arriendo</li>
+      <li>No publicarán el mismo inmueble más de una vez simultáneamente</li>
+    </ul>
+    <p>ArriendaYa se reserva el derecho de eliminar publicaciones que incumplan estas condiciones o que sean reportadas como fraudulentas.</p>
+
+    <h2>5. Membresía PRO y Pagos</h2>
+    <p>La App ofrece una membresía PRO con beneficios adicionales mediante pago. Al adquirir la membresía PRO, el usuario acepta que:</p>
+    <ul>
+      <li>El cobro se realizará a través de Google Play según el plan seleccionado</li>
+      <li>La suscripción se renueva automáticamente salvo que se cancele con al menos 24 horas de anticipación antes del período de renovación</li>
+      <li>No se realizan reembolsos por períodos parciales de uso</li>
+      <li>Los precios pueden cambiar con previo aviso de 30 días</li>
+    </ul>
+    <p>Para cancelar la membresía, el usuario debe hacerlo directamente desde la configuración de Google Play Store.</p>
+
+    <h2>6. Verificación de Identidad</h2>
+    <p>La App ofrece un proceso voluntario de verificación de identidad. Al someterse a este proceso, el usuario autoriza expresamente el tratamiento de sus datos biométricos y documentos de identidad con el único fin de verificar su identidad. Los documentos enviados son revisados por el equipo de ArriendaYa y eliminados una vez concluido el proceso.</p>
+
+    <h2>7. Conducta del Usuario</h2>
+    <p>Está prohibido usar la App para:</p>
+    <ul>
+      <li>Publicar información falsa, engañosa o fraudulenta</li>
+      <li>Acosar, amenazar o discriminar a otros usuarios</li>
+      <li>Realizar actividades ilegales o que vulneren derechos de terceros</li>
+      <li>Enviar spam o comunicaciones no solicitadas</li>
+      <li>Intentar acceder sin autorización a sistemas o datos de otros usuarios</li>
+      <li>Publicar contenido ofensivo, obsceno o inapropiado</li>
+    </ul>
+
+    <h2>8. Limitación de Responsabilidad</h2>
+    <p>ArriendaYa actúa como plataforma intermediaria y NO es responsable por:</p>
+    <ul>
+      <li>El incumplimiento de los contratos de arrendamiento entre usuarios</li>
+      <li>La veracidad de la información publicada por los usuarios</li>
+      <li>Daños o perjuicios derivados del uso de la App</li>
+      <li>La disponibilidad ininterrumpida de la plataforma</li>
+      <li>Pérdida de datos por causas fuera de nuestro control</li>
+    </ul>
+
+    <h2>9. Propiedad Intelectual</h2>
+    <p>Todos los derechos de propiedad intelectual sobre la App, su diseño, código fuente, logotipos y contenidos propios pertenecen exclusivamente a ArriendaYa. Queda prohibida su reproducción, distribución o modificación sin autorización expresa y escrita.</p>
+
+    <h2>10. Modificaciones</h2>
+    <p>Nos reservamos el derecho de modificar estos Términos en cualquier momento. Las modificaciones entrarán en vigor al ser publicadas en la App. El uso continuado de la App tras la publicación de cambios constituye la aceptación de los nuevos términos.</p>
+
+    <h2>11. Ley Aplicable y Jurisdicción</h2>
+    <p>Estos Términos se rigen por las leyes de la República de Colombia. Cualquier controversia será sometida a los jueces competentes de la ciudad de Medellín, Colombia, renunciando expresamente a cualquier otro fuero.</p>
+
+    <h2>12. Contacto</h2>
+    <div class="contact-box">
+      Para consultas sobre estos Términos: <a href="mailto:arriendaya.app@gmail.com">arriendaya.app@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- POLÍTICA DE PRIVACIDAD -->
+  <div class="doc" id="privacidad">
+    <div class="doc-header">
+      <h1>Política de Privacidad y Tratamiento de Datos</h1>
+      <div class="date">Última actualización: 3 de junio de 2025</div>
+    </div>
+
+    <h2>1. Responsable del Tratamiento</h2>
+    <p>El responsable del tratamiento de sus datos personales es el desarrollador de la aplicación ArriendaYa, identificado como persona natural, con domicilio en Medellín, Colombia.</p>
+    <p>Esta Política cumple con la <strong>Ley 1581 de 2012</strong> (Ley de Protección de Datos Personales de Colombia) y sus decretos reglamentarios.</p>
+
+    <h2>2. Datos que Recopilamos</h2>
+    <h3>2.1 Datos que usted nos proporciona</h3>
+    <ul>
+      <li>Nombre completo y correo electrónico (registro con Google o email)</li>
+      <li>Número de teléfono (opcional)</li>
+      <li>Fotografías de inmuebles que publique</li>
+      <li>Fotografía de documento de identidad y rostro (solo para verificación voluntaria)</li>
+      <li>Información de los inmuebles publicados (descripción, precio, ubicación, fotos)</li>
+      <li>Mensajes enviados a través de la plataforma</li>
+    </ul>
+    <h3>2.2 Datos que recopilamos automáticamente</h3>
+    <ul>
+      <li>Identificador de dispositivo</li>
+      <li>Dirección IP y datos de conexión</li>
+      <li>Datos de uso de la App (pantallas visitadas, funciones utilizadas)</li>
+      <li>Token de notificaciones push</li>
+    </ul>
+
+    <h2>3. Finalidad del Tratamiento</h2>
+    <p>Utilizamos sus datos personales para:</p>
+    <ul>
+      <li>Crear y gestionar su cuenta de usuario</li>
+      <li>Publicar y mostrar propiedades en arriendo</li>
+      <li>Verificar su identidad cuando lo solicite voluntariamente</li>
+      <li>Procesar pagos de membresía PRO a través de Google Play</li>
+      <li>Enviar notificaciones sobre su cuenta y publicaciones</li>
+      <li>Mejorar la funcionalidad y experiencia de la App</li>
+      <li>Cumplir con obligaciones legales aplicables</li>
+      <li>Prevenir fraudes y garantizar la seguridad de la plataforma</li>
+    </ul>
+
+    <h2>4. Base Legal del Tratamiento</h2>
+    <ul>
+      <li>Su consentimiento expreso al registrarse en la App</li>
+      <li>La ejecución del contrato de uso de la plataforma</li>
+      <li>El interés legítimo en la seguridad y mejora del servicio</li>
+      <li>El cumplimiento de obligaciones legales</li>
+    </ul>
+
+    <h2>5. Compartición de Datos con Terceros</h2>
+    <p>Sus datos pueden ser compartidos con:</p>
+    <ul>
+      <li>Firebase (Google LLC): autenticación, base de datos y almacenamiento en la nube</li>
+      <li>Cloudinary: almacenamiento y procesamiento de imágenes</li>
+      <li>Google Play: procesamiento de pagos de membresía</li>
+      <li>OneSignal: envío de notificaciones push</li>
+    </ul>
+    <p>Todos estos proveedores actúan como encargados del tratamiento y cuentan con políticas de privacidad propias. No vendemos ni cedemos sus datos a terceros con fines comerciales.</p>
+
+    <h2>6. Datos de Verificación de Identidad</h2>
+    <ul>
+      <li>El envío de documentos de identidad y fotografía es completamente voluntario</li>
+      <li>Los documentos son revisados únicamente por el equipo de ArriendaYa</li>
+      <li>Una vez completada la verificación, los documentos originales son eliminados</li>
+      <li>Solo conservamos el resultado de la verificación (verificado / no verificado)</li>
+      <li>Nunca compartimos sus documentos de identidad con otros usuarios</li>
+    </ul>
+
+    <h2>7. Transferencias Internacionales de Datos</h2>
+    <p>Sus datos pueden ser almacenados en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, a través de los servicios de Firebase y Cloudinary. Dichas transferencias se realizan bajo las garantías adecuadas conforme a la normativa colombiana de protección de datos.</p>
+
+    <h2>8. Conservación de los Datos</h2>
+    <p>Conservamos sus datos mientras mantenga su cuenta activa. Si elimina su cuenta:</p>
+    <ul>
+      <li>Sus datos de perfil serán eliminados en un plazo de 30 días</li>
+      <li>Las publicaciones asociadas a su cuenta serán eliminadas</li>
+      <li>Los mensajes intercambiados pueden permanecer en cuentas de otros usuarios</li>
+      <li>Podemos conservar datos por obligación legal durante el tiempo que exija la ley</li>
+    </ul>
+
+    <h2>9. Sus Derechos</h2>
+    <p>De acuerdo con la Ley 1581 de 2012, usted tiene derecho a:</p>
+    <ul>
+      <li>Conocer, actualizar y rectificar sus datos personales</li>
+      <li>Solicitar prueba de la autorización otorgada para el tratamiento</li>
+      <li>Ser informado sobre el uso de sus datos</li>
+      <li>Presentar quejas ante la Superintendencia de Industria y Comercio</li>
+      <li>Revocar la autorización y solicitar la eliminación de sus datos</li>
+      <li>Acceder gratuitamente a sus datos personales</li>
+    </ul>
+    <p>Para ejercer estos derechos, contáctenos en <a href="mailto:arriendaya.app@gmail.com" style="color:var(--accent)">arriendaya.app@gmail.com</a>. Responderemos en un plazo máximo de 10 días hábiles.</p>
+
+    <h2>10. Seguridad de los Datos</h2>
+    <ul>
+      <li>Cifrado de datos en tránsito mediante HTTPS/TLS</li>
+      <li>Autenticación segura a través de Firebase Authentication</li>
+      <li>Acceso restringido a los datos por parte del personal autorizado</li>
+      <li>Monitoreo de accesos y actividades sospechosas</li>
+    </ul>
+
+    <h2>11. Cookies y Tecnologías Similares</h2>
+    <p>La App utiliza tecnologías similares a las cookies para mejorar la experiencia del usuario, como tokens de sesión y preferencias locales almacenadas en el dispositivo. Estos datos no se comparten con terceros y pueden eliminarse desinstalando la App.</p>
+
+    <h2>12. Menores de Edad</h2>
+    <p>La App está dirigida exclusivamente a mayores de 18 años. No recopilamos conscientemente datos de menores de edad. Si detectamos que un menor ha creado una cuenta, la eliminaremos de inmediato.</p>
+
+    <h2>13. Cambios en esta Política</h2>
+    <p>Podemos actualizar esta Política periódicamente. Le notificaremos los cambios significativos mediante una notificación en la App o por correo electrónico. El uso continuado de la App tras la publicación de cambios implica su aceptación.</p>
+
+    <h2>14. Divulgación de Datos por Mandato Legal</h2>
+    <p>Los datos personales recopilados por ArriendaYa podrán ser divulgados a autoridades competentes cuando así lo exija la ley colombiana o una orden judicial. En particular:</p>
+    <ul>
+      <li>Cuando una autoridad judicial, fiscal o administrativa lo requiera mediante orden o requerimiento legal válido</li>
+      <li>Para cumplir con obligaciones establecidas en la legislación colombiana vigente</li>
+      <li>Para cooperar con investigaciones de fraude, delitos informáticos u otras actividades ilícitas</li>
+      <li>Para proteger los derechos, la seguridad o la propiedad de ArriendaYa, sus usuarios o terceros, cuando la ley lo permita</li>
+    </ul>
+    <p>En estos casos, ArriendaYa entregará únicamente los datos estrictamente necesarios para atender el requerimiento legal, y en la medida en que la ley lo permita, notificará al titular afectado sobre dicha divulgación.</p>
+
+    <h2>15. Contacto y Reclamaciones</h2>
+    <p>Para consultas, solicitudes o reclamaciones relacionadas con el tratamiento de sus datos personales:</p>
+    <div class="contact-box">
+      <a href="mailto:arriendaya.app@gmail.com">arriendaya.app@gmail.com</a><br><br>
+      También puede presentar reclamaciones ante la <strong>Superintendencia de Industria y Comercio (SIC)</strong> de Colombia, entidad que ejerce vigilancia sobre el cumplimiento de la normativa de protección de datos.
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 ArriendaYa · Medellín, Colombia · <a href="mailto:arriendaya.app@gmail.com" style="color:var(--accent)">arriendaya.app@gmail.com</a>
+</footer>
+
+<script>
+  function showDoc(id, btn) {
+    document.querySelectorAll('.doc').forEach(d => d.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
