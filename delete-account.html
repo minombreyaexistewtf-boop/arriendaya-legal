@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eliminar cuenta – ArriendaYA</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #333; }
+    .header { background: linear-gradient(135deg, #6a0dad, #9b30ff); padding: 40px 24px; text-align: center; }
+    .header h1 { color: #fff; font-size: 26px; margin-bottom: 8px; }
+    .header p  { color: rgba(255,255,255,0.85); font-size: 15px; }
+    .container { max-width: 680px; margin: 32px auto; padding: 0 16px 60px; }
+    .card { background: #fff; border-radius: 16px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    .card h2 { font-size: 18px; color: #6a0dad; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+    .card p, .card li { font-size: 15px; line-height: 1.7; color: #555; }
+    .card ul { padding-left: 20px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+    .warning { background: #fff3cd; border-left: 4px solid #ffc107; padding: 14px 16px; border-radius: 8px; margin-top: 14px; font-size: 14px; color: #856404; }
+    .steps { counter-reset: step; }
+    .step { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
+    .step-num { background: #6a0dad; color: #fff; border-radius: 50%; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; flex-shrink: 0; margin-top: 2px; }
+    .step-text { font-size: 15px; color: #555; line-height: 1.6; }
+    .contact-btn { display: block; background: #6a0dad; color: #fff; text-align: center; padding: 16px; border-radius: 12px; text-decoration: none; font-size: 16px; font-weight: 600; margin-top: 8px; }
+    .contact-btn:hover { background: #5a009d; }
+    .data-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    .data-table th { background: #f0e6ff; color: #6a0dad; text-align: left; padding: 10px 12px; }
+    .data-table td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; color: #555; }
+    .badge-del { background: #fde8e8; color: #c0392b; padding: 2px 8px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+    .badge-keep { background: #e8f5e9; color: #27ae60; padding: 2px 8px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+    footer { text-align: center; font-size: 12px; color: #999; margin-top: 32px; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🗑️ Eliminar cuenta – ArriendaYA</h1>
+  <p>Arriendos fácil y seguro</p>
+</div>
+
+<div class="container">
+
+  <!-- Qué se elimina -->
+  <div class="card">
+    <h2>📋 ¿Qué datos se eliminan?</h2>
+    <table class="data-table">
+      <tr><th>Dato</th><th>Acción</th></tr>
+      <tr><td>Perfil de usuario (nombre, foto, correo)</td><td><span class="badge-del">Se elimina</span></td></tr>
+      <tr><td>Publicaciones activas</td><td><span class="badge-del">Se elimina</span></td></tr>
+      <tr><td>Conversaciones y mensajes</td><td><span class="badge-del">Se elimina</span></td></tr>
+      <tr><td>Favoritos guardados</td><td><span class="badge-del">Se elimina</span></td></tr>
+      <tr><td>Historial de pagos y suscripciones</td><td><span class="badge-keep">Se conserva 5 años (obligación legal Colombia – Ley 1581/2012)</span></td></tr>
+      <tr><td>Registros de seguridad y auditoría</td><td><span class="badge-keep">Se conserva 1 año</span></td></tr>
+    </table>
+    <div class="warning">⚠️ Una vez eliminada la cuenta, esta acción <strong>no se puede deshacer</strong>. Perderás acceso a todas tus publicaciones, mensajes y datos guardados.</div>
+  </div>
+
+  <!-- Cómo solicitar -->
+  <div class="card">
+    <h2>🔢 Cómo solicitar la eliminación</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Abre la app <strong>ArriendaYA</strong> en tu dispositivo.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Ve a <strong>Perfil → Configuración → Eliminar cuenta</strong>.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Confirma tu identidad y acepta los términos de eliminación.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">Tu cuenta será eliminada en un plazo máximo de <strong>30 días hábiles</strong>.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Solicitud por correo -->
+  <div class="card">
+    <h2>✉️ ¿No tienes acceso a la app?</h2>
+    <p>Si no puedes acceder a la app, envíanos un correo desde la dirección asociada a tu cuenta y procesaremos la eliminación manualmente en un plazo de 30 días hábiles.</p>
+    <br/>
+    <a class="contact-btn" href="mailto:minombreyaexistewtf@gmail.com?subject=Solicitud%20eliminación%20de%20cuenta%20ArriendaYA">
+      📧 Solicitar eliminación por correo
+    </a>
+  </div>
+
+  <footer>
+    ArriendaYA · Colombia · <a href="https://minombreyaexistewtf-boop.github.io/arriendaya-legal" style="color:#6a0dad;">Política de privacidad</a>
+  </footer>
+
+</div>
+</body>
+</html>
