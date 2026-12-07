@@ -26,11 +26,6 @@ ArriendaYA es una plataforma de arriendos colombiana que conecta a landlords y t
 ## 6. Ley Aplicable
 - Estos términos se rigen por las leyes de Colombia.
 - Controversias: tribunales de Medellín.
-
----
-
-### 🔧 Después de agregar el contenido:
-
 1. `git add README.md`
 2. `git commit -m "feat: add Terms of Service for Play Console"`
 3. `git push origin main`
