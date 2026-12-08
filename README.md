@@ -1,6 +1,6 @@
 # Términos de Servicio de ArriendaYA
 
-**Fecha de entrada en vigor:** 6 de diciembre de 2026
+**Fecha de entrada en vigor:** 8 de diciembre de 2026
 
 ## 1. Introducción
 Bienvenido a **ArriendaYA**. Esta aplicación móvil ("app", "nosotros", "nuestro") ofrece una plataforma para que landlords y tenants publiquen, busquen y gestionen arriendos de propiedades en Colombia. Al acceder o usar la app, aceptas estos términos. Si no estás de acuerdo con alguna parte, por favor no uses la aplicación.
@@ -29,8 +29,8 @@ Bienvenido a **ArriendaYA**. Esta aplicación móvil ("app", "nosotros", "nuestr
 - El tratamiento de datos personales se realiza de acuerdo con la **Ley 1581 de 2012** y sus decretos reglamentarios de Colombia.
 - Al registrarse, el usuario consiente el tratamiento de sus datos para los fines de la plataforma (búsqueda de arriendos, contacto con posibles arrendadores/arrendatarios, notificaciones).
 - Los datos personales no se venden ni comparten con terceros para fines de marketing, excepto cuando sea necesario para completar un arriendo (contacto entre landlord y tenant).
-- El usuario tiene derecho a solicitar la rectificación, actualización o supresión de sus datos en cualquier momento, escribiendo a: `privacidad@arriendaya.com` (o el email que ustedes tengan).
-- Para más detalles, consulta nuestra [Política de Privacidad](#).
+- El usuario tiene derecho a solicitar la rectificación, actualización o supresión de sus datos en cualquier momento, escribiendo a: `arriendaya.app@gmail.com`.
+- Para más detalles, consulta nuestra [Política de Privacidad](https://minombreyaexistewtf-boop.github.io/arriendaya-legal/#privacidad).
 
 ## 6. Enlaces y Contenidos de Terceros
 - La app puede contener enlaces a sitios web de terceros (bancos, instituciones públicas, inmobiliarias). ArriendaYA no se hace responsable del contenido o las prácticas de privacidad de esos sitios.
@@ -60,5 +60,5 @@ Bienvenido a **ArriendaYA**. Esta aplicación móvil ("app", "nosotros", "nuestr
 
 ---
 
-**¿Preguntas?** Contacta: `hola@arriendaya.com`  
-**Versión:** 1.0 | **Fecha:** 6 de diciembre de 2026
+**¿Preguntas?** Contacta: `arriendaya.app@gmail.com`  
+**Versión:** 1.1 | **Fecha:** 8 de diciembre de 2026

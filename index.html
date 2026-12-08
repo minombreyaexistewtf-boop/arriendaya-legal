@@ -184,7 +184,7 @@
   <div class="doc active" id="terminos">
     <div class="doc-header">
       <h1>Términos y Condiciones de Uso</h1>
-      <div class="date">Última actualización: 3 de junio de 2025</div>
+      <div class="date">Última actualización: 8 de diciembre de 2026</div>
     </div>
 
     <h2>1. Aceptación de los Términos</h2>
@@ -275,7 +275,7 @@
   <div class="doc" id="privacidad">
     <div class="doc-header">
       <h1>Política de Privacidad y Tratamiento de Datos</h1>
-      <div class="date">Última actualización: 3 de junio de 2025</div>
+      <div class="date">Última actualización: 8 de diciembre de 2026</div>
     </div>
 
     <h2>1. Responsable del Tratamiento</h2>
@@ -402,7 +402,7 @@
 </div>
 
 <footer>
-  © 2025 ArriendaYa · Medellín, Colombia · <a href="mailto:arriendaya.app@gmail.com" style="color:var(--accent)">arriendaya.app@gmail.com</a>
+  © 2026 ArriendaYa · Medellín, Colombia · <a href="mailto:arriendaya.app@gmail.com" style="color:var(--accent)">arriendaya.app@gmail.com</a> · <a href="delete-account.html" style="color:var(--accent)">Eliminar cuenta</a>
 </footer>
 
 <script>
@@ -411,7 +411,18 @@
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
     document.getElementById(id).classList.add('active');
     btn.classList.add('active');
+    history.replaceState(null, '', '#' + id);
   }
+
+  // Abrir la pestaña indicada por el ancla de la URL (#terminos / #privacidad).
+  // Permite usar URLs distintas para Términos y Privacidad en Play Console.
+  window.addEventListener('load', function () {
+    var h = location.hash.replace('#', '');
+    if (h !== 'terminos' && h !== 'privacidad') return;
+    document.querySelectorAll('.tab').forEach(function (b) {
+      if (b.getAttribute('onclick').indexOf("showDoc('" + h + "'") !== -1) showDoc(h, b);
+    });
+  });
 </script>
 </body>
 </html>
