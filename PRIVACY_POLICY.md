@@ -3,9 +3,9 @@
 **Fecha de entrada en vigor:** 8 de diciembre de 2026
 
 ## 1. Información del Responsable
-- **Responsable:** Desarrollador de la aplicación ArriendaYA, persona natural, con domicilio en Medellín, Colombia
-- **Correo de contacto:** `arriendaya.app@gmail.com`
-- **Domicilio:** Medellín, Colombia
+- **Responsable:** Desarrollador de la aplicación ArriendaYA, persona natural, con domicilio en Cali, Colombia
+- **Correo de contacto:** `minombreyaexistewtf@gmail.com`
+- **Domicilio:** Cali, Colombia
 
 Esta Política cumple con la **Ley 1581 de 2012** (Ley de Protección de Datos Personales de Colombia) y sus decretos reglamentarios.
 
@@ -51,7 +51,7 @@ De acuerdo a la Ley 1581 de 2012, el usuario puede:
 - **Revocar el consentimiento** para el tratamiento de sus datos.
 - **Oponerse** al tratamiento de sus datos para fines específicos.
 
-Para ejercer estos derechos, escribe a: `arriendaya.app@gmail.com` en un plazo máximo de 10 días hábiles.
+Para ejercer estos derechos, escribe a: `minombreyaexistewtf@gmail.com` en un plazo máximo de 10 días hábiles.
 
 ## 6. Seguridad de los Datos
 - Implementamos medidas de seguridad técnicas y organizativas para proteger los datos personales contra pérdida, acceso no autorizado, alteración o divulgación.
@@ -67,14 +67,14 @@ Para ejercer estos derechos, escribe a: `arriendaya.app@gmail.com` en un plazo m
 
 ## 9. Menores de Edad
 - La app está dirigida exclusivamente a mayores de 18 años.
-- No recopilamos conscientemente información personal de menores de edad. Si eres padre o tutor y descubres que tu hijo nos ha proporcionado datos personales, contacta de inmediato a `arriendaya.app@gmail.com` para su eliminación.
+- No recopilamos conscientemente información personal de menores de edad. Si eres padre o tutor y descubres que tu hijo nos ha proporcionado datos personales, contacta de inmediato a `minombreyaexistewtf@gmail.com` para su eliminación.
 
 ## 10. Cambios a esta Política
 - Podemos actualizar la Política de Privacidad de vez en cuando. Publicaremos los cambios en esta página y, cuando los cambios sean significativos, notificaremos a los usuarios a través de la app y/o correo electrónico. El uso continuado de la app después de la fecha de entrada en vigor de los cambios implicará aceptación de la nueva Política.
 
 ## 11. Contacto
 Para dudas, ejercicios de derechos o más información:
-- **Email:** `arriendaya.app@gmail.com`
+- **Email:** `minombreyaexistewtf@gmail.com`
 - **Fecha de última actualización:** 8 de diciembre de 2026
 
 También puede presentar reclamaciones ante la **Superintendencia de Industria y Comercio (SIC)** de Colombia.
